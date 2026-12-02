@@ -201,8 +201,3 @@ POST /api/students/ prin Django Test Client -> 405 (Method Not Allowed (POST): /
 
 Am folosit Gemini ca suport pe parcursul temei: m-a ajutat să înțeleg mai ușor ce am de completat în fiecare fișier, mi-a explicat cum se folosește decoratorul `@require_GET` și cum se scrie un test în Django, și m-a ajutat să îmi formulez mai clar răspunsurile din acest fișier. După ce am completat codul, am verificat singur că totul merge bine rulând testele automate (`python manage.py test students`) și testând fiecare adresă în terminal cu `curl` și în consola Django.
 
-## Predare
-
-Includeți în arhiva cu rezolvarea individuală codul sursă, fișierul `README.md` cu răspunsurile și rezultatele verificărilor, testele și `requirements.txt`.
-
-Înainte de arhivare, excludeți directoarele `.venv` și `__pycache__`, baza locală `db.sqlite3` și fișierele temporare. Nu includeți parole, token-uri sau chei API.
