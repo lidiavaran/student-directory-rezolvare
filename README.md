@@ -199,9 +199,7 @@ POST /api/students/ prin Django Test Client -> 405 (Method Not Allowed (POST): /
 
 ## Declararea utilizării instrumentelor de inteligență artificială
 
-Dacă ați folosit instrumente de inteligență artificială, precizați care au fost acestea, pentru ce le-ați folosit și cum ați verificat rezultatele, conform fișei disciplinei. Dacă nu ați folosit astfel de instrumente, menționați acest lucru.
-
-*Declarație individuală: de completat.*
+Am folosit Gemini ca suport pe parcursul temei: m-a ajutat să înțeleg mai ușor ce am de completat în fiecare fișier, mi-a explicat cum se folosește decoratorul `@require_GET` și cum se scrie un test în Django, și m-a ajutat să îmi formulez mai clar răspunsurile din acest fișier. După ce am completat codul, am verificat singur că totul merge bine rulând testele automate (`python manage.py test students`) și testând fiecare adresă în terminal cu `curl` și în consola Django.
 
 ## Predare
 
